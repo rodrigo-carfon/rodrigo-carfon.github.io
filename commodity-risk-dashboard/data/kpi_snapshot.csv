@@ -1,3 +1,3 @@
 ticker,commodity,commodity_pt,unit,exchange,contract_lbs,last_date,last_close,day_change_pct,vol_21d_annual_pct,drawdown_pct,pct_from_high_pct,high_52w,low_52w,risk_flag,contract_notional_usd,corr_coffee_cotton_63d
-KC=F,Coffee (Arabica),Coffee,US¢/lb,ICE,37500,2026-12-28,287.6,-1.89,32.3,-34.5,-23.9,377.75,244.4,WARN,107850.0,0.15
-CT=F,Cotton No.2,Cotton,US¢/lb,ICE,50000,2026-12-28,84.19,-4.54,33.6,-18.3,-8.9,92.39,61.06,WARN,42095.0,0.15
+KC=F,Coffee (Arabica),Coffee,US¢/lb,ICE,37500,2026-12-29,282.05,-2.0,32.5,-35.7,-25.3,377.75,244.4,WARN,105769.0,0.17
+CT=F,Cotton No.2,Cotton,US¢/lb,ICE,50000,2026-12-29,83.55,-0.76,33.3,-18.9,-9.6,92.39,61.06,WARN,41775.0,0.17
